@@ -41,11 +41,19 @@ end
 for _, reactor in ipairs(config.reactors) do
     table.insert(settings, {
         type = "double-setting",
+        name = "setting-reactor-power-" .. reactor.id,
+        setting_type = "startup",
+        default_value = 0,
+        minimum_value = 0,
+        maximum_value = 1000000
+    })
+    table.insert(settings, {
+        type = "double-setting",
         name = "setting-neighbor-bonus-" .. reactor.id,
         setting_type = "startup",
         default_value = reactor.default_neighbor_bonus,
         minimum_value = 0.0,
-        maximum_value = 100.0,
+        maximum_value = 10000.0,
     })
 end
 

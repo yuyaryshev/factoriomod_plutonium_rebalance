@@ -5,7 +5,7 @@ return {
             id = "uranium-fuel-cell",
             default_weight = 4.0,
             default_capacity = 10.0,
-        },	
+        },
         {
             id = "plutonium-fuel-cell",
             default_weight = 4.0,
@@ -27,13 +27,9 @@ return {
             default_capacity = 500.0,
         },
     },
-    reactors = {		
+    reactors = {
 		{
 			id = "nuclear-reactor",
-			default_neighbor_bonus = 100.0,
-        },
-		{
-			id = "MOX-reactor",
 			default_neighbor_bonus = 100.0,
         },
         {
